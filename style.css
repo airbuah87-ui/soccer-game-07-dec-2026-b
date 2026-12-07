@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  background: #0b1220;
+  color: #e5e7eb;
+  font-family: system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  padding: 16px;
+  text-align: center;
+}
+
+canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+}
+
+.help {
+  margin: 12px 0 0;
+  font-size: 15px;
+  color: #d1d5db;
+}
+
+.help.small {
+  font-size: 13px;
+  color: #9ca3af;
+}
